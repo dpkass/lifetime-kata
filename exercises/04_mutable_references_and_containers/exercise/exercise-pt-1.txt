@@ -1,0 +1,2 @@
+it happens because println borrows as ref and the lifetime of the mut borrow
+ was forced to extend to the end of the function.
